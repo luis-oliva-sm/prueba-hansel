@@ -8,6 +8,7 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { name: 'Dashboard', path: '/dashboard', icon: '📊' },
+  { name: 'Products', path: '/products', icon: '📦' },
   { name: 'Profile', path: '/profile', icon: '👤' },
   { name: 'Settings', path: '/settings', icon: '⚙️' },
 ];
